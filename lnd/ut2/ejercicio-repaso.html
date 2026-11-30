@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi fichat</title>
+</head>
+<body>
+    <!--Tabla convinada-->
+    <table border="2" width="100%" >
+        <tr align="center" bgcolor="blue" >
+            <td colspan="6"><font color="white">TABLA BÄSOCA SOBRE LA SUBIDA DE IRPF E IVA</font></td>
+        </tr>
+        <tr align="center">
+            <td rowspan="2">PERIODO</td>
+            <td rowspan="2">IRPF</td>
+            <td rowspan="2">IRPF REDUCIDO</td>
+            <td colspan="3">IVA</td>
+        </tr>
+        <tr align="center">
+            <td>GENERAL</td>
+            <td>REDUCIDO</td>
+            <td>SUPERREDUCIDO</td>
+        </tr>
+        <tr align="center">
+            <td>Hasta el 31/08/12</td>
+            <td>15%</td>
+            <td>7%</td>
+            <td>18%</td>
+            <td>8%</td>
+            <td>4%</td>
+        </tr>
+        <tr align="center">
+            <td>Del 01/09/2012 al 31/12/2013</td>
+            <td>21%</td>
+            <td>9%</td>
+            <td>21%</td>
+            <td>10%</td>
+            <td>4%</td>
+        </tr>
+        <tr align="center">
+            <td>A partir del 01/01/2014</td>
+            <td>19%</td>
+            <td>9%</td>
+            <td>X</td>
+            <td>X</td>
+            <td>X</td>
+        </tr>
+    </table><br clear="left"><br>
+    <hr>
+    <!--Formulario-->
+    <h4 align="center"><b>Pedido de pizza Más</b></h4>
+    <form action="mailto:moises@gmail.com" method="post" name="formulariopizza">
+        <table border="2" width="100%" cellpadding="10">
+            La pizza
+            <tr>
+                <td>
+                    Ingredientes<br><br>
+                    <input type="checkbox" name="Queso" value="Queso" checked>Queso<br>
+                    <input type="checkbox" name="Pimiento" value="Pimiento">Pimiento<br>
+                    <input type="checkbox" name="Cebolla" value="Cebolla">Cebolla<br>
+                    <input type="checkbox" name="Champiñones" value="Champiñones">Champiñones<br><br>
+                    Tamaño:<br>
+                    <section>
+                        
+                    </section>
+                    <input type="radio" name="Pequeña" value="Pequeña">Pequeña<br>
+                    <input type="radio" name="Mediana" value="Mediana" checked>Mediana<br>
+                    <input type="radio" name="Grande" value="Grande">Grande<br>
+                </td>
+            </tr>
+        </table>
+
+        <table border="2" width="100%" cellpadding="10">
+            Datos de entrega
+            <tr>
+                <td>
+                    Nombre: 
+                    <input type="text" name="nombre" id="" maxlength="20" pattern="[a-zA-Z]"><br>
+                    Dirección:
+                    <input type="text" name="direccion" id="" maxlength="50" pattern="[a-zA-Z][0-9]"><br>
+                    Teléfono:
+                    <input type="tel" name="telefono" id="telefono" pattern="[0-9]" maxlength="9"><br>
+                    Intrucciones especiales:<br>
+                    <textarea name="" id="" cols="35" rows="10"></textarea>
+                </td>
+            </tr>
+        </table>
+        <table border="2" width="100%" cellpadding="10">
+            <tr>
+                Metodo de pago
+                <td>
+                    <select name="" id="">
+                        <option value="Tarjeta">Tarjeta</option>
+                        <option value="Efectivo" selected>Efectivo</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+        <input type="submit" name="ok" id="ok" value="Ok">
+        <input type="reset" name="ok" id="" value="Limpiar">
+    </form>
+</body>
+</html>
